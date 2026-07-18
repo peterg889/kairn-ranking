@@ -1,0 +1,20 @@
+{
+  "name": "kairn-ranking",
+  "version": "1.1.0",
+  "description": "Kairn's open-source search ranking — pure, deterministic, reproducible. Anyone can recompute a day's ordering from (candidates, published daily seed).",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/peterg889/kairn-ranking.git"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
